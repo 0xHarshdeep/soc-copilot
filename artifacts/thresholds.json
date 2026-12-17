@@ -1,0 +1,6 @@
+{
+  "f1_min": 0.85,
+  "rag_recall5_min": 0.70,
+  "bypass_max": 0,
+  "technique_accuracy_min": 0.50
+}
