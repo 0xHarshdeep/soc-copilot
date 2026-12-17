@@ -6,3 +6,4 @@ artifacts/*.json
 !artifacts/thresholds.json
 artifacts/report.md
 data/golden/golden.jsonl
+artifacts/sft.jsonl
