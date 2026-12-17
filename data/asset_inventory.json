@@ -1,0 +1,11 @@
+{
+  "10.0.4.12": {"role": "app-server", "tier": 4},
+  "10.0.4.13": {"role": "app-server", "tier": 4},
+  "10.0.4.21": {"role": "database", "tier": 5},
+  "10.0.4.30": {"role": "backup-server", "tier": 3},
+  "10.0.4.7": {"role": "build-agent", "tier": 1},
+  "10.0.5.114": {"role": "workstation", "tier": 2},
+  "10.0.5.207": {"role": "workstation", "tier": 2},
+  "10.0.9.5": {"role": "domain-controller", "tier": 5},
+  "10.0.8.40": {"role": "vulnerability-scanner", "tier": 3}
+}
