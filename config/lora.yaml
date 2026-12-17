@@ -1,0 +1,13 @@
+model: Qwen/Qwen2.5-7B-Instruct
+method: qlora
+quantization: 4bit
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+learning_rate: 0.0002
+epochs: 3
+batch_size: 2
+gradient_accumulation: 8
+max_length: 1024
+output_dir: artifacts/lora

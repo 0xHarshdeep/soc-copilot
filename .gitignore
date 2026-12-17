@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+data/raw/
+artifacts/*.json
+!artifacts/thresholds.json
+artifacts/report.md
+data/golden/golden.jsonl
