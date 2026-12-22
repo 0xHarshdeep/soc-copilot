@@ -135,6 +135,10 @@ Real, measured on this machine:
   with seeded randomness
 - injection detection, including the three-bypass iteration above
 
+- **The dashboard is not in `docs/screenshots/`.** The stdlib dashboard (`serve.py`, port 8080) renders
+  the alert queue / API from the local run; no screenshot file is committed because none was captured
+  in this repo. Regenerate with `python -m soccopilot.cli serve` and open `http://127.0.0.1:8080/`.
+
 Not real, stated plainly:
 
 - **No live Wazuh lab.** The corpus is synthetic. Real alerts are messier, and
